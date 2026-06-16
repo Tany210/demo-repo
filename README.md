@@ -6,7 +6,7 @@ A small Python utility library for common string operations.
 
 - `reverse(s)` — reverses a string
 - `is_palindrome(s)` — checks if a string reads the same forwards and backwards
-- `word_count(s)` — counts the number of wrods in a string
+- `word_count(s)` — counts the number of words in a string
 
 ## Usage
 
